@@ -3,81 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact | Sweet Penguin Cupcake Bakery</title>
-  <link rel="icon" href="../favicon.png">
-  <link rel="stylesheet" href="../styles.css">
-  <script src="../site.js" defer></script>
+  <title>Home | Sweet Penguin Cupcake Bakery</title>
+  <link rel="icon" href="./favicon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
 </head>
 <body>
-<link rel="preload" as="image" href="../assets/149ae.svg"/>
-<link rel="preload" as="image" href="../assets/48b5a.png"/>
-<link rel="preload" as="image" href="../assets/d93e6.svg"/>
-<link rel="preload" as="image" href="../assets/d4fd2.svg"/>
-<link rel="preload" as="image" href="../assets/22ae9.svg"/>
+<link rel="preload" as="image" href="./assets/96b1d.svg"/>
+<link rel="preload" as="image" href="./assets/48b5a.png"/>
+<link rel="preload" as="image" href="./assets/41bf2.svg"/>
+<link rel="preload" as="image" href="./assets/9687a.svg"/>
+<link rel="preload" as="image" href="./assets/03772.png"/>
+<link rel="preload" as="image" href="./assets/0a4a6.png"/>
+<link rel="preload" as="image" href="./assets/d93e6.svg"/>
+<link rel="preload" as="image" href="./assets/d4fd2.svg"/>
+<link rel="preload" as="image" href="./assets/22ae9.svg"/>
 <div id="home" class="home-frame">
 <div class="home-page">
 <header class="bakery-header relative isolate bg-[#ffedf8]">
-<img src="../assets/149ae.svg" alt="" class="absolute inset-0 -z-10 h-full w-full object-fill"/>
+<img src="./assets/96b1d.svg" alt="" class="absolute inset-0 -z-10 h-full w-full object-fill"/>
 <div class="brand ">
-<img src="../assets/48b5a.png" alt="" class="brand-mascot"/>
+<img src="./assets/48b5a.png" alt="" class="brand-mascot"/>
 <p class="brand-title">Sweet Penguin</p>
 <p class="brand-subtitle">Cupcake Bakery</p>
 </div>
 <nav aria-label="Main navigation" class="bakery-nav flex items-center">
-<a href="../" class="bakery-link">Home</a>
-<a href="../menu/" class="bakery-link">Menu</a>
-<a href="../contact/" aria-current="page" class="bakery-link">Contact</a>
+<a href="#home" aria-current="page" class="bakery-link">Home</a>
+<a href="./menu/" class="bakery-link">Menu</a>
+<a href="./contact/" class="bakery-link">Contact</a>
 </nav>
 </header>
-<main class="home-content contact-content grid gap-6 bg-[#ffc8e9]">
-<section class="contact-intro grid items-center gap-8 rounded-[24px] border-2 border-[#ffd3e7] bg-[#ffedf8]" aria-labelledby="contact-heading">
-<div class="contact-intro-copy flex flex-col items-start gap-3">
-<h1 id="contact-heading" class="text-[clamp(32px,4vw,56px)]">Contact Sweet Penguin</h1>
-<p class="text-[22px] leading-[1.5]">Have a question about our cupcakes, custom orders, or bakery events? We&#x27;d love to hear from you.</p>
-<button type="button" class="bakery-link contact-action cursor-pointer">Start enquiry</button>
-</div>
-<div class="relative aspect-[3/2] w-full overflow-hidden rounded-[20px] border-5 border-[#6ed5f8] bg-[#c1f0ff]">
-<img src="../assets/48b5a.png" alt="Penguin baker holding a blue cupcake" class="absolute top-[-12.22%] left-[-1.22%] h-[103.7%] w-[102.44%] max-w-none object-contain"/>
-</div>
+<main class="home-content flex flex-col items-center gap-8 bg-[#ffc8e9]">
+<section class="hero-panel flex w-full flex-col items-center justify-center gap-4 rounded-[24px] border-2 border-[#ffd3e7] bg-[#ffedf8] text-center" aria-labelledby="welcome">
+<h1 id="welcome" class="text-[clamp(32px,5vw,56px)]">Welcome to Sweet Penguin</h1>
+<p class="text-[22px] leading-[1.5]">Indulge in our playful world of cupcakes, custom treats, and bakery magic. We&#x27;re all about spreading joy, one delicious bite at a time.</p>
+<a href="./menu/" class="bakery-link hero-link">View Menu</a>
 </section>
-<form id="contact-form" aria-labelledby="message-heading" class="contact-form grid gap-6 rounded-[24px] border-2 border-[#ffd3e7] bg-[#ffedf8]">
-<h2 id="message-heading" class="text-[36px] leading-none">Send us a message</h2>
-<div class="grid gap-4">
-<div class="grid gap-4 sm:grid-cols-2">
-<label class="contact-field grid gap-2 text-[18px]">Name<input autoComplete="name" placeholder="Your name" required="" name="name"/>
-</label>
-<label class="contact-field grid gap-2 text-[18px]">Email<input type="email" autoComplete="email" placeholder="hello@example.com" required="" name="email"/>
-</label>
+<div class="mascot-ring relative aspect-square w-full max-w-[420px] overflow-hidden rounded-full border-5 border-[#6ed5f8] bg-[#c1f0ff]">
+<img src="./assets/48b5a.png" alt="Penguin baker holding a blue cupcake" class="absolute top-[-12.44%] left-[-4.63%] size-[102.44%] max-w-none object-contain"/>
 </div>
-<label class="contact-field grid gap-2 text-[18px]">Subject<input placeholder="General enquiry / Custom order" required="" name="subject" value=""/>
-</label>
-<label class="contact-field grid gap-2 text-[18px]">Message<textarea name="message" placeholder="Tell us about your celebration, flavor ideas, and guest count..." required="">
-</textarea>
-</label>
+<section id="contact" tabindex="-1" aria-label="Contact topics" class="quick-links grid w-full grid-cols-3">
+<a href="./contact/?topic=general#contact-form" class="quick-link relative isolate grid aspect-[5/3] w-full max-w-[300px] cursor-pointer place-items-center rounded-[50%] p-2 text-center text-[clamp(16px,2.5vw,28px)]">
+<img src="./assets/41bf2.svg" alt="" class="absolute inset-0 -z-10 block w-full"/>General Enquiries</a>
+<a href="./contact/?topic=custom-order#contact-form" class="quick-link relative isolate grid aspect-[5/3] w-full max-w-[300px] cursor-pointer place-items-center rounded-[50%] p-2 text-center text-[clamp(16px,2.5vw,28px)]">
+<img src="./assets/9687a.svg" alt="" class="absolute inset-0 -z-10 block w-full"/>Custom Orders</a>
+<a href="./contact/?topic=partnership#contact-form" class="quick-link relative isolate grid aspect-[5/3] w-full max-w-[300px] cursor-pointer place-items-center rounded-[50%] p-2 text-center text-[clamp(16px,2.5vw,28px)]">
+<img src="./assets/9687a.svg" alt="" class="absolute inset-0 -z-10 block w-full"/>Partnership</a>
+</section>
+<section id="menu" tabindex="-1" aria-labelledby="featured-heading" class="grid w-full gap-6">
+<h2 id="featured-heading" class="text-[36px] leading-none">Featured Flavors</h2>
+<div class="grid gap-6 sm:grid-cols-2">
+<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] flavor-card gap-4 rounded-[20px] bg-[#ffedf8] p-[18px]">
+<div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] aspect-[524/220] rounded-[16px]">
+<img src="./assets/03772.png" alt="Blueberry Dream cupcakes" class="absolute w-full max-w-none left-0 top-[-108.61%] h-[357.94%]"/>
 </div>
-<div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-<button type="submit" disabled class="bakery-link contact-action cursor-pointer" aria-describedby="message-status">Send message</button>
-<p id="message-status" role="status" class="text-sm leading-normal">Preview only. Messages aren’t sent or saved.</p>
+<div class="grid gap-2">
+<h3 class="text-[32px]">Blueberry Dream</h3>
+<p class="leading-[1.5] text-[18px] ">Sample details: blueberry cake, blueberry buttercream, blue sprinkles.</p>
+<p class="text-[22px]">Sample price: $5.50</p>
 </div>
-</form>
-<section aria-label="Enquiry topics" class="grid gap-6 md:grid-cols-3">
-<button type="button" class="contact-topic flex cursor-pointer flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
-<span class="text-[24px]">General Enquiries</span>
-<span class="text-[16px] leading-[1.5]">Questions about our menu or bakery.</span>
-</button>
-<button type="button" class="contact-topic flex cursor-pointer flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
-<span class="text-[24px]">Custom Orders</span>
-<span class="text-[16px] leading-[1.5]">Weddings, birthdays, and corporate events.</span>
-</button>
-<button type="button" class="contact-topic flex cursor-pointer flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
-<span class="text-[24px]">Press &amp; Partnerships</span>
-<span class="text-[16px] leading-[1.5]">Collaborations and media requests.</span>
-</button>
+</article>
+<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] flavor-card gap-4 rounded-[20px] bg-[#ffedf8] p-[18px]">
+<div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] aspect-[524/220] rounded-[16px]">
+<img src="./assets/0a4a6.png" alt="Salted Caramel cupcakes" class="absolute w-full max-w-none left-[0.18%] top-[-71.95%] h-[357.88%]"/>
+</div>
+<div class="grid gap-2">
+<h3 class="text-[32px]">Salted Caramel</h3>
+<p class="leading-[1.5] text-[18px] ">Sample details: caramel cake, salted caramel buttercream, flaky sea salt.</p>
+<p class="text-[22px]">Sample price: $5.75</p>
+</div>
+</article>
+</div>
 </section>
 </main>
 <footer class="bakery-footer bg-[#45383b] text-[#f8c8de]">
 <div class="brand brand-footer">
-<img src="../assets/48b5a.png" alt="" class="brand-mascot"/>
+<img src="./assets/48b5a.png" alt="" class="brand-mascot"/>
 <p class="brand-title">Sweet Penguin</p>
 <p class="brand-subtitle">Cupcake Bakery</p>
 </div>
@@ -106,13 +107,13 @@
 <h2 id="connect-heading" class="text-[17.63px]">CONNECT</h2>
 <ul class="footer-socials">
 <li class="relative h-[48.45px] w-[52.0833px]">
-<img src="../assets/d93e6.svg" alt="Instagram" class="block max-w-none"/>
+<img src="./assets/d93e6.svg" alt="Instagram" class="block max-w-none"/>
 </li>
 <li class="relative h-[48.45px] w-[52.0833px]">
-<img src="../assets/d4fd2.svg" alt="YouTube" class="block max-w-none"/>
+<img src="./assets/d4fd2.svg" alt="YouTube" class="block max-w-none"/>
 </li>
 <li class="relative h-[48.45px] w-[52.0833px]">
-<img src="../assets/22ae9.svg" alt="Facebook" class="block max-w-none"/>
+<img src="./assets/22ae9.svg" alt="Facebook" class="block max-w-none"/>
 </li>
 </ul>
 </section>
