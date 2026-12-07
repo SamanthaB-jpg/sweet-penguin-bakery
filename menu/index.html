@@ -6,7 +6,6 @@
   <title>Cupcake Menu | Sweet Penguin Cupcake Bakery</title>
   <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
-  <script src="../site.js" defer></script>
 </head>
 <body>
 <link rel="preload" as="image" href="../assets/21ba4.svg"/>
@@ -42,18 +41,23 @@
 <h1 id="menu-heading" class="text-[clamp(36px,6vw,56px)]">Cupcake Menu</h1>
 <p class="text-[22px] leading-[1.5]">See down below for the sample details for a review of the menu</p>
 <div class="flex min-h-[51px] items-center">
-<a class="bakery-link menu-enquire" href="../contact/?topic=custom-order#contact-form">Enquire about a custom order</a>
+<a class="bakery-link menu-enquire" href="../contact/#custom-order">Enquire about a custom order</a>
 </div>
 </section>
-<div class="menu-categories flex flex-wrap items-center justify-evenly gap-y-3" role="group" aria-label="Filter cupcakes">
-<button type="button" class="bakery-link menu-category cursor-pointer" aria-pressed="true" aria-controls="cupcake-results">All</button>
-<button type="button" class="bakery-link menu-category cursor-pointer" aria-pressed="false" aria-controls="cupcake-results">Classics</button>
-<button type="button" class="bakery-link menu-category cursor-pointer" aria-pressed="false" aria-controls="cupcake-results">Seasonal</button>
+<fieldset class="menu-filter">
+<legend class="sr-only">Filter cupcakes</legend>
+<div class="menu-categories flex flex-wrap items-center justify-evenly gap-y-3">
+<input class="sr-only" type="radio" name="cupcake-category" id="filter-all" aria-controls="cupcake-results" checked>
+<label for="filter-all" class="bakery-link menu-category cursor-pointer">All</label>
+<input class="sr-only" type="radio" name="cupcake-category" id="filter-classics" aria-controls="cupcake-results">
+<label for="filter-classics" class="bakery-link menu-category cursor-pointer">Classics</label>
+<input class="sr-only" type="radio" name="cupcake-category" id="filter-seasonal" aria-controls="cupcake-results">
+<label for="filter-seasonal" class="bakery-link menu-category cursor-pointer">Seasonal</label>
 </div>
-<p class="sr-only" role="status">8 cupcakes shown</p>
+</fieldset>
 <section id="cupcake-results" aria-label="Cupcake flavors" class="menu-results grid gap-6">
 <div class="menu-featured grid gap-6 sm:grid-cols-2">
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] flavor-card gap-4 rounded-[20px] bg-[#ffedf8] p-[18px]">
+<article data-category="seasonal" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] flavor-card gap-4 rounded-[20px] bg-[#ffedf8] p-[18px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] aspect-[524/220] rounded-[16px]">
 <img src="../assets/03772.png" alt="Blueberry Dream cupcakes" class="absolute w-full max-w-none left-0 top-[-103.2%] h-[357.95%]"/>
 </div>
@@ -63,7 +67,7 @@
 <p class="text-[22px]">Sample price: $5.50</p>
 </div>
 </article>
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] flavor-card gap-4 rounded-[20px] bg-[#ffedf8] p-[18px]">
+<article data-category="classics" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] flavor-card gap-4 rounded-[20px] bg-[#ffedf8] p-[18px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] aspect-[524/220] rounded-[16px]">
 <img src="../assets/0a4a6.png" alt="Salted Caramel cupcakes" class="absolute w-full max-w-none left-0 top-[-104.55%] h-[357.95%]"/>
 </div>
@@ -75,7 +79,7 @@
 </article>
 </div>
 <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
+<article data-category="seasonal" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] menu-card-photo rounded-[12px]">
 <img src="../assets/8e610.png" alt="Lemon Sunshine cupcakes" class="absolute w-full max-w-none left-[0.02%] top-[-87.31%] h-[315.63%]"/>
 </div>
@@ -85,7 +89,7 @@
 <p class="text-[20px]">Sample price: $5.25</p>
 </div>
 </article>
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
+<article data-category="seasonal" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] menu-card-photo rounded-[12px]">
 <img src="../assets/56e16.png" alt="Raspberry Swirl cupcakes" class="absolute w-full max-w-none left-0 top-[-133.93%] h-[315.63%]"/>
 </div>
@@ -95,7 +99,7 @@
 <p class="text-[20px]">Sample price: $5.50</p>
 </div>
 </article>
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
+<article data-category="classics" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] menu-card-photo rounded-[12px]">
 <img src="../assets/71ae8.png" alt="Carrot Cake cupcakes" class="absolute w-full max-w-none left-[-0.01%] top-[0.39%] h-[140.28%]"/>
 </div>
@@ -105,7 +109,7 @@
 <p class="text-[20px]">Sample price: $5.75</p>
 </div>
 </article>
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
+<article data-category="seasonal" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] menu-card-photo rounded-[12px]">
 <img src="../assets/275d0.png" alt="Strawberry Sparkle cupcakes" class="absolute w-full max-w-none left-0 top-[-85.4%] h-[315.63%]"/>
 </div>
@@ -115,7 +119,7 @@
 <p class="text-[20px]">Sample price: $5.50</p>
 </div>
 </article>
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
+<article data-category="classics" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] menu-card-photo rounded-[12px]">
 <img src="../assets/c0818.png" alt="Chocolate Ganache cupcakes" class="absolute w-full max-w-none left-0 top-[-57.39%] h-[315.56%]"/>
 </div>
@@ -125,7 +129,7 @@
 <p class="text-[20px]">Sample price: $5.75</p>
 </div>
 </article>
-<article class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
+<article data-category="classics" class="flex min-w-0 flex-col border-2 border-[#ffd3e7] menu-card gap-3 rounded-[18px] bg-[#ffdfed] p-[14px]">
 <div class="relative overflow-hidden border-2 border-[#ffd3e7] bg-[#ffc8e9] menu-card-photo rounded-[12px]">
 <img src="../assets/0d2f1.png" alt="Vanilla Bean cupcakes" class="absolute w-full max-w-none left-0 top-[-94.75%] h-[315.63%]"/>
 </div>

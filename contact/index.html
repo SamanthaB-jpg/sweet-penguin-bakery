@@ -6,7 +6,6 @@
   <title>Contact | Sweet Penguin Cupcake Bakery</title>
   <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
-  <script src="../site.js" defer></script>
 </head>
 <body>
 <link rel="preload" as="image" href="../assets/149ae.svg"/>
@@ -34,45 +33,42 @@
 <div class="contact-intro-copy flex flex-col items-start gap-3">
 <h1 id="contact-heading" class="text-[clamp(32px,4vw,56px)]">Contact Sweet Penguin</h1>
 <p class="text-[22px] leading-[1.5]">Have a question about our cupcakes, custom orders, or bakery events? We&#x27;d love to hear from you.</p>
-<button type="button" class="bakery-link contact-action cursor-pointer">Start enquiry</button>
+<a href="#contact-form" class="bakery-link contact-action">Draft an enquiry</a>
 </div>
 <div class="relative aspect-[3/2] w-full overflow-hidden rounded-[20px] border-5 border-[#6ed5f8] bg-[#c1f0ff]">
 <img src="../assets/48b5a.png" alt="Penguin baker holding a blue cupcake" class="absolute top-[-12.22%] left-[-1.22%] h-[103.7%] w-[102.44%] max-w-none object-contain"/>
 </div>
 </section>
-<form id="contact-form" aria-labelledby="message-heading" class="contact-form grid gap-6 rounded-[24px] border-2 border-[#ffd3e7] bg-[#ffedf8]">
-<h2 id="message-heading" class="text-[36px] leading-none">Send us a message</h2>
+<section id="contact-form" tabindex="-1" aria-labelledby="message-heading" class="contact-form grid gap-6 rounded-[24px] border-2 border-[#ffd3e7] bg-[#ffedf8]">
+<h2 id="message-heading" class="text-[36px] leading-none">Draft a message</h2>
+<p class="text-sm leading-normal">You can draft a message here, but this website can’t send or save it.</p>
 <div class="grid gap-4">
 <div class="grid gap-4 sm:grid-cols-2">
-<label class="contact-field grid gap-2 text-[18px]">Name<input autoComplete="name" placeholder="Your name" required="" name="name"/>
+<label class="contact-field grid gap-2 text-[18px]">Name<input autoComplete="name" placeholder="Your name"/>
 </label>
-<label class="contact-field grid gap-2 text-[18px]">Email<input type="email" autoComplete="email" placeholder="hello@example.com" required="" name="email"/>
+<label class="contact-field grid gap-2 text-[18px]">Email<input type="email" autoComplete="email" placeholder="hello@example.com"/>
 </label>
 </div>
-<label class="contact-field grid gap-2 text-[18px]">Subject<input placeholder="General enquiry / Custom order" required="" name="subject" value=""/>
+<label class="contact-field grid gap-2 text-[18px]">Subject<input placeholder="General enquiry / Custom order"/>
 </label>
-<label class="contact-field grid gap-2 text-[18px]">Message<textarea name="message" placeholder="Tell us about your celebration, flavor ideas, and guest count..." required="">
+<label class="contact-field grid gap-2 text-[18px]">Message<textarea placeholder="Tell us about your celebration, flavor ideas, and guest count...">
 </textarea>
 </label>
 </div>
-<div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-<button type="submit" disabled class="bakery-link contact-action cursor-pointer" aria-describedby="message-status">Send message</button>
-<p id="message-status" role="status" class="text-sm leading-normal">Preview only. Messages aren’t sent or saved.</p>
-</div>
-</form>
+</section>
 <section aria-label="Enquiry topics" class="grid gap-6 md:grid-cols-3">
-<button type="button" class="contact-topic flex cursor-pointer flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
+<article id="general" tabindex="-1" class="contact-topic flex flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
 <span class="text-[24px]">General Enquiries</span>
 <span class="text-[16px] leading-[1.5]">Questions about our menu or bakery.</span>
-</button>
-<button type="button" class="contact-topic flex cursor-pointer flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
+</article>
+<article id="custom-order" tabindex="-1" class="contact-topic flex flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
 <span class="text-[24px]">Custom Orders</span>
 <span class="text-[16px] leading-[1.5]">Weddings, birthdays, and corporate events.</span>
-</button>
-<button type="button" class="contact-topic flex cursor-pointer flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
+</article>
+<article id="partnership" tabindex="-1" class="contact-topic flex flex-col items-start gap-3 rounded-[18px] border-2 border-[#ffd3e7] bg-[#ffdfed] p-[18px] text-left">
 <span class="text-[24px]">Press &amp; Partnerships</span>
 <span class="text-[16px] leading-[1.5]">Collaborations and media requests.</span>
-</button>
+</article>
 </section>
 </main>
 <footer class="bakery-footer bg-[#45383b] text-[#f8c8de]">
